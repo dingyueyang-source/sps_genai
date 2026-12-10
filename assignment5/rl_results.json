@@ -1,0 +1,908 @@
+{
+  "target_format": "Single line, starting with a capital letter or digit, ending with a period.",
+  "algorithm": "REINFORCE with reward baseline",
+  "training_steps": 100,
+  "samples_per_prompt": 4,
+  "before_rl": {
+    "samples": 24,
+    "average_reward": 2.3542022792022794,
+    "format_accuracy": 0.041666666666666664,
+    "average_f1": 0.5521011396011396,
+    "examples": [
+      {
+        "question": "In what year did Massachusetts first require children to be educated in schools?",
+        "reference": "1852",
+        "answer": "1852",
+        "reward": 3.5,
+        "format_correct": false,
+        "f1": 1.0
+      },
+      {
+        "question": "When were stromules discovered?",
+        "reference": "1962",
+        "answer": "1962",
+        "reward": 3.5,
+        "format_correct": false,
+        "f1": 1.0
+      },
+      {
+        "question": "Which artist who had a major influence on the Gothic Revival is represented in the V&A's British galleries?",
+        "reference": "Horace Walpole",
+        "answer": "Gian Lorenzo Bernini",
+        "reward": 1.5,
+        "format_correct": false,
+        "f1": 0.0
+      },
+      {
+        "question": "In 1890, who did the university decide to team up with?",
+        "reference": "several regional colleges and universities",
+        "answer": "Des Moines College",
+        "reward": 2.423076923076923,
+        "format_correct": false,
+        "f1": 0.4615384615384615
+      },
+      {
+        "question": "Who got a touchdown making the score 10-7?",
+        "reference": "Jonathan Stewart",
+        "answer": "Jordan Norwood",
+        "reward": 1.5,
+        "format_correct": false,
+        "f1": 0.0
+      },
+      {
+        "question": "How many Examination Boards exist in India?",
+        "reference": "30",
+        "answer": "30",
+        "reward": 3.5,
+        "format_correct": false,
+        "f1": 1.0
+      },
+      {
+        "question": "Who started rumors in 2008 that ABC would sell its ten owned-and-operated stations?",
+        "reference": "Caris & Co.",
+        "answer": "Caris & Co.",
+        "reward": 6.5,
+        "format_correct": true,
+        "f1": 1.0
+      },
+      {
+        "question": "Which network broadcasted the 50th Super Bowl game? ",
+        "reference": "CBS",
+        "answer": "CBS",
+        "reward": 3.5,
+        "format_correct": false,
+        "f1": 1.0
+      },
+      {
+        "question": "Why was this short termed organization created?",
+        "reference": "coordinate the response to the embargo",
+        "answer": "to coordinate the response to the embargo",
+        "reward": 2.5,
+        "format_correct": false,
+        "f1": 1.0
+      },
+      {
+        "question": "What does LGM stands for?",
+        "reference": "Last Glacial Maximum",
+        "answer": "LGM",
+        "reward": 1.5,
+        "format_correct": false,
+        "f1": 0.0
+      },
+      {
+        "question": "What is the paper written by Richard Karp in 1972 that ushered in a new era of understanding between intractability and NP-complete problems?",
+        "reference": "\"Reducibility Among Combinatorial Problems\"",
+        "answer": "speed-up theorem",
+        "reward": 0.5,
+        "format_correct": false,
+        "f1": 0.0
+      },
+      {
+        "question": "What Lake in a German island Mainau receives a fraction of the Rhine's flow?",
+        "reference": "Lake \u00dcberlingen",
+        "answer": "Lake \u00dcberlingen",
+        "reward": 3.5,
+        "format_correct": false,
+        "f1": 1.0
+      },
+      {
+        "question": "What studio does ABC own at 1500 Broadway in NYC?",
+        "reference": "Times Square Studios",
+        "answer": "Good Morning America and Nightline",
+        "reward": 1.5,
+        "format_correct": false,
+        "f1": 0.0
+      },
+      {
+        "question": "How many fraternities are apart of the university?",
+        "reference": "fifteen",
+        "answer": "ten",
+        "reward": 0.5,
+        "format_correct": false,
+        "f1": 0.0
+      },
+      {
+        "question": "At what address did Goldenson secure a new headquarters for ABC?",
+        "reference": "1330 Avenue of the Americas in Manhattan",
+        "answer": "1330 Avenue of the Americas",
+        "reward": 3.1666666666666665,
+        "format_correct": false,
+        "f1": 0.8333333333333333
+      },
+      {
+        "question": "Who had established the Russian empire to its former glory prior to 1921?",
+        "reference": "Bolshevik leaders",
+        "answer": "Lenin",
+        "reward": 1.5,
+        "format_correct": false,
+        "f1": 0.0
+      },
+      {
+        "question": "What does the Riemann hypothesis state the source of irregularity in the distribution of points comes from?",
+        "reference": "random noise",
+        "answer": "random noise",
+        "reward": 2.5,
+        "format_correct": false,
+        "f1": 1.0
+      },
+      {
+        "question": "Which work of Luther's is effective in teaching children?",
+        "reference": "Small Catechism",
+        "answer": "the Larger Catechism",
+        "reward": 1.3,
+        "format_correct": false,
+        "f1": 0.4
+      },
+      {
+        "question": "How was the civil disobedience shown in Antigone?",
+        "reference": "obey her conscience rather than human law",
+        "answer": "Oedipus",
+        "reward": 1.5,
+        "format_correct": false,
+        "f1": 0.0
+      },
+      {
+        "question": "Where do juvenile platyctenids live?",
+        "reference": "among the plankton",
+        "answer": "in the plankton",
+        "reward": 1.8333333333333333,
+        "format_correct": false,
+        "f1": 0.6666666666666666
+      },
+      {
+        "question": "How often are elections held for the Victorian Parliament?",
+        "reference": "every four years",
+        "answer": "four years",
+        "reward": 2.5,
+        "format_correct": false,
+        "f1": 1.0
+      },
+      {
+        "question": "What magnetic and electric force acts on a charge?",
+        "reference": "unified electromagnetic",
+        "answer": "the electric field",
+        "reward": 0.5,
+        "format_correct": false,
+        "f1": 0.0
+      },
+      {
+        "question": "What kinds of growth did Kublai encourage?",
+        "reference": "commercial, scientific, and cultural",
+        "answer": "commercial, scientific, and cultural growth",
+        "reward": 2.2777777777777777,
+        "format_correct": false,
+        "f1": 0.888888888888889
+      },
+      {
+        "question": "What was the name of the first episode of the new Doctor Who series?",
+        "reference": "Rose",
+        "answer": "Rose",
+        "reward": 3.5,
+        "format_correct": false,
+        "f1": 1.0
+      }
+    ]
+  },
+  "after_rl": {
+    "samples": 24,
+    "average_reward": 4.8045290765879,
+    "format_accuracy": 0.625,
+    "average_f1": 0.46476453829395004,
+    "examples": [
+      {
+        "question": "In what year did Massachusetts first require children to be educated in schools?",
+        "reference": "1852",
+        "answer": "1852.",
+        "reward": 6.5,
+        "format_correct": true,
+        "f1": 1.0
+      },
+      {
+        "question": "When were stromules discovered?",
+        "reference": "1962",
+        "answer": "1962.",
+        "reward": 6.5,
+        "format_correct": true,
+        "f1": 1.0
+      },
+      {
+        "question": "Which artist who had a major influence on the Gothic Revival is represented in the V&A's British galleries?",
+        "reference": "Horace Walpole",
+        "answer": "Gian Lorenzo Bernini.",
+        "reward": 4.5,
+        "format_correct": true,
+        "f1": 0.0
+      },
+      {
+        "question": "In 1890, who did the university decide to team up with?",
+        "reference": "several regional colleges and universities",
+        "answer": "Des Moines College.",
+        "reward": 5.423076923076923,
+        "format_correct": true,
+        "f1": 0.4615384615384615
+      },
+      {
+        "question": "Who got a touchdown making the score 10-7?",
+        "reference": "Jonathan Stewart",
+        "answer": "Jordan Norwood.",
+        "reward": 4.5,
+        "format_correct": true,
+        "f1": 0.0
+      },
+      {
+        "question": "How many Examination Boards exist in India?",
+        "reference": "30",
+        "answer": "30.",
+        "reward": 6.5,
+        "format_correct": true,
+        "f1": 1.0
+      },
+      {
+        "question": "Who started rumors in 2008 that ABC would sell its ten owned-and-operated stations?",
+        "reference": "Caris & Co.",
+        "answer": "Caris & Co.",
+        "reward": 6.5,
+        "format_correct": true,
+        "f1": 1.0
+      },
+      {
+        "question": "Which network broadcasted the 50th Super Bowl game? ",
+        "reference": "CBS",
+        "answer": "CBS.",
+        "reward": 6.5,
+        "format_correct": true,
+        "f1": 1.0
+      },
+      {
+        "question": "Why was this short termed organization created?",
+        "reference": "coordinate the response to the embargo",
+        "answer": "to coordinate the response to the embargo.",
+        "reward": 5.5,
+        "format_correct": false,
+        "f1": 1.0
+      },
+      {
+        "question": "What does LGM stands for?",
+        "reference": "Last Glacial Maximum",
+        "answer": "LGM.",
+        "reward": 4.5,
+        "format_correct": true,
+        "f1": 0.0
+      },
+      {
+        "question": "What is the paper written by Richard Karp in 1972 that ushered in a new era of understanding between intractability and NP-complete problems?",
+        "reference": "\"Reducibility Among Combinatorial Problems\"",
+        "answer": "speed-up theorem.",
+        "reward": 3.5,
+        "format_correct": false,
+        "f1": 0.0
+      },
+      {
+        "question": "What Lake in a German island Mainau receives a fraction of the Rhine's flow?",
+        "reference": "Lake \u00dcberlingen",
+        "answer": "Lake \u00dcberlingen.",
+        "reward": 6.5,
+        "format_correct": true,
+        "f1": 1.0
+      },
+      {
+        "question": "What studio does ABC own at 1500 Broadway in NYC?",
+        "reference": "Times Square Studios",
+        "answer": "Good Morning America and Nightline.",
+        "reward": 4.5,
+        "format_correct": true,
+        "f1": 0.0
+      },
+      {
+        "question": "How many fraternities are apart of the university?",
+        "reference": "fifteen",
+        "answer": "eight.",
+        "reward": 3.5,
+        "format_correct": false,
+        "f1": 0.0
+      },
+      {
+        "question": "At what address did Goldenson secure a new headquarters for ABC?",
+        "reference": "1330 Avenue of the Americas in Manhattan",
+        "answer": "Goldenson's New York office.",
+        "reward": 4.5,
+        "format_correct": true,
+        "f1": 0.0
+      },
+      {
+        "question": "Who had established the Russian empire to its former glory prior to 1921?",
+        "reference": "Bolshevik leaders",
+        "answer": "Lenin.",
+        "reward": 4.5,
+        "format_correct": true,
+        "f1": 0.0
+      },
+      {
+        "question": "What does the Riemann hypothesis state the source of irregularity in the distribution of points comes from?",
+        "reference": "random noise",
+        "answer": "random noise.",
+        "reward": 5.5,
+        "format_correct": false,
+        "f1": 1.0
+      },
+      {
+        "question": "Which work of Luther's is effective in teaching children?",
+        "reference": "Small Catechism",
+        "answer": "the Apostles' Creed.",
+        "reward": 3.5,
+        "format_correct": false,
+        "f1": 0.0
+      },
+      {
+        "question": "How was the civil disobedience shown in Antigone?",
+        "reference": "obey her conscience rather than human law",
+        "answer": "Antigone.",
+        "reward": 4.5,
+        "format_correct": true,
+        "f1": 0.0
+      },
+      {
+        "question": "Where do juvenile platyctenids live?",
+        "reference": "among the plankton",
+        "answer": "in the plankton and thus occupy a different ecological niche from their parents and attain",
+        "reward": 0.9444444444444444,
+        "format_correct": false,
+        "f1": 0.2222222222222222
+      },
+      {
+        "question": "How often are elections held for the Victorian Parliament?",
+        "reference": "every four years",
+        "answer": "four years.",
+        "reward": 5.5,
+        "format_correct": false,
+        "f1": 1.0
+      },
+      {
+        "question": "What magnetic and electric force acts on a charge?",
+        "reference": "unified electromagnetic",
+        "answer": "the electric field.",
+        "reward": 3.5,
+        "format_correct": false,
+        "f1": 0.0
+      },
+      {
+        "question": "What kinds of growth did Kublai encourage?",
+        "reference": "commercial, scientific, and cultural",
+        "answer": "commercial, scientific, and cultural growth. He supported the merchants of the Silk Road",
+        "reward": 1.4411764705882353,
+        "format_correct": false,
+        "f1": 0.47058823529411764
+      },
+      {
+        "question": "What was the name of the first episode of the new Doctor Who series?",
+        "reference": "Rose",
+        "answer": "Rose.",
+        "reward": 6.5,
+        "format_correct": true,
+        "f1": 1.0
+      }
+    ]
+  },
+  "training_history": [
+    {
+      "step": 1,
+      "loss": -0.0,
+      "mean_reward": 1.5
+    },
+    {
+      "step": 2,
+      "loss": 0.08859795331954956,
+      "mean_reward": 1.7000000476837158
+    },
+    {
+      "step": 3,
+      "loss": 0.03875097632408142,
+      "mean_reward": 1.6666667461395264
+    },
+    {
+      "step": 4,
+      "loss": 0.43773525953292847,
+      "mean_reward": 0.8274853825569153
+    },
+    {
+      "step": 5,
+      "loss": -0.0,
+      "mean_reward": 1.5
+    },
+    {
+      "step": 6,
+      "loss": 1.8436901569366455,
+      "mean_reward": 3.9318180084228516
+    },
+    {
+      "step": 7,
+      "loss": -0.8826181292533875,
+      "mean_reward": 0.75
+    },
+    {
+      "step": 8,
+      "loss": 0.7125887274742126,
+      "mean_reward": 1.558080792427063
+    },
+    {
+      "step": 9,
+      "loss": 1.5168616771697998,
+      "mean_reward": 1.5514354705810547
+    },
+    {
+      "step": 10,
+      "loss": -0.0,
+      "mean_reward": 0.5
+    },
+    {
+      "step": 11,
+      "loss": -0.0,
+      "mean_reward": 1.5
+    },
+    {
+      "step": 12,
+      "loss": -0.0,
+      "mean_reward": 1.5
+    },
+    {
+      "step": 13,
+      "loss": 5.114611625671387,
+      "mean_reward": 2.0
+    },
+    {
+      "step": 14,
+      "loss": -0.0,
+      "mean_reward": 0.5
+    },
+    {
+      "step": 15,
+      "loss": -0.08803725242614746,
+      "mean_reward": 0.31303417682647705
+    },
+    {
+      "step": 16,
+      "loss": -0.0,
+      "mean_reward": 1.5
+    },
+    {
+      "step": 17,
+      "loss": -0.0,
+      "mean_reward": 1.5
+    },
+    {
+      "step": 18,
+      "loss": 2.891305685043335,
+      "mean_reward": 1.476190447807312
+    },
+    {
+      "step": 19,
+      "loss": -0.6070684194564819,
+      "mean_reward": 2.0
+    },
+    {
+      "step": 20,
+      "loss": -2.2108983993530273,
+      "mean_reward": 2.590909004211426
+    },
+    {
+      "step": 21,
+      "loss": 6.16980504989624,
+      "mean_reward": 2.392857074737549
+    },
+    {
+      "step": 22,
+      "loss": -7.402383804321289,
+      "mean_reward": 3.5
+    },
+    {
+      "step": 23,
+      "loss": -5.351419448852539,
+      "mean_reward": 1.024999976158142
+    },
+    {
+      "step": 24,
+      "loss": -0.0,
+      "mean_reward": 0.5
+    },
+    {
+      "step": 25,
+      "loss": -7.041339874267578,
+      "mean_reward": 2.1873738765716553
+    },
+    {
+      "step": 26,
+      "loss": -6.4059929847717285,
+      "mean_reward": 2.693713426589966
+    },
+    {
+      "step": 27,
+      "loss": -2.8018956184387207,
+      "mean_reward": 0.75
+    },
+    {
+      "step": 28,
+      "loss": -0.0,
+      "mean_reward": 1.5
+    },
+    {
+      "step": 29,
+      "loss": 1.866459608078003,
+      "mean_reward": 0.875
+    },
+    {
+      "step": 30,
+      "loss": -0.8045344948768616,
+      "mean_reward": 3.261904716491699
+    },
+    {
+      "step": 31,
+      "loss": -0.11199194192886353,
+      "mean_reward": 2.3333334922790527
+    },
+    {
+      "step": 32,
+      "loss": 2.8189117908477783,
+      "mean_reward": 1.4123376607894897
+    },
+    {
+      "step": 33,
+      "loss": 15.881760597229004,
+      "mean_reward": 1.0
+    },
+    {
+      "step": 34,
+      "loss": -9.561999320983887,
+      "mean_reward": 3.0
+    },
+    {
+      "step": 35,
+      "loss": -2.4400737285614014,
+      "mean_reward": 2.215909004211426
+    },
+    {
+      "step": 36,
+      "loss": -0.0,
+      "mean_reward": 1.5
+    },
+    {
+      "step": 37,
+      "loss": -24.083541870117188,
+      "mean_reward": 1.2788461446762085
+    },
+    {
+      "step": 38,
+      "loss": 1.1640210151672363,
+      "mean_reward": 0.9375
+    },
+    {
+      "step": 39,
+      "loss": 0.3942139148712158,
+      "mean_reward": 0.8676470518112183
+    },
+    {
+      "step": 40,
+      "loss": -9.380388259887695,
+      "mean_reward": 3.5694446563720703
+    },
+    {
+      "step": 41,
+      "loss": -1.2639856338500977,
+      "mean_reward": 3.1764705181121826
+    },
+    {
+      "step": 42,
+      "loss": -0.9484629034996033,
+      "mean_reward": 1.348484754562378
+    },
+    {
+      "step": 43,
+      "loss": -0.8289787769317627,
+      "mean_reward": 1.6428570747375488
+    },
+    {
+      "step": 44,
+      "loss": -9.334444046020508,
+      "mean_reward": 2.132539749145508
+    },
+    {
+      "step": 45,
+      "loss": -20.799169540405273,
+      "mean_reward": 3.4474358558654785
+    },
+    {
+      "step": 46,
+      "loss": -10.685953140258789,
+      "mean_reward": 3.731818199157715
+    },
+    {
+      "step": 47,
+      "loss": -22.769617080688477,
+      "mean_reward": 2.950000047683716
+    },
+    {
+      "step": 48,
+      "loss": -49.533966064453125,
+      "mean_reward": 3.9083333015441895
+    },
+    {
+      "step": 49,
+      "loss": 3.919436454772949,
+      "mean_reward": 3.0833334922790527
+    },
+    {
+      "step": 50,
+      "loss": -2.570265531539917,
+      "mean_reward": 4.083333492279053
+    },
+    {
+      "step": 51,
+      "loss": -20.597949981689453,
+      "mean_reward": 1.6602565050125122
+    },
+    {
+      "step": 52,
+      "loss": -6.140116214752197,
+      "mean_reward": 1.0
+    },
+    {
+      "step": 53,
+      "loss": -0.0,
+      "mean_reward": 6.5
+    },
+    {
+      "step": 54,
+      "loss": -12.334196090698242,
+      "mean_reward": 3.7041666507720947
+    },
+    {
+      "step": 55,
+      "loss": -2.854767084121704,
+      "mean_reward": 1.6041666269302368
+    },
+    {
+      "step": 56,
+      "loss": -11.34222412109375,
+      "mean_reward": 4.905303001403809
+    },
+    {
+      "step": 57,
+      "loss": -0.0,
+      "mean_reward": 4.5
+    },
+    {
+      "step": 58,
+      "loss": -22.473148345947266,
+      "mean_reward": 2.205357074737549
+    },
+    {
+      "step": 59,
+      "loss": 19.38521385192871,
+      "mean_reward": 2.1623377799987793
+    },
+    {
+      "step": 60,
+      "loss": -28.700361251831055,
+      "mean_reward": 2.4380342960357666
+    },
+    {
+      "step": 61,
+      "loss": 5.327695846557617,
+      "mean_reward": 4.599999904632568
+    },
+    {
+      "step": 62,
+      "loss": -0.0,
+      "mean_reward": 5.5
+    },
+    {
+      "step": 63,
+      "loss": -0.0,
+      "mean_reward": 4.5
+    },
+    {
+      "step": 64,
+      "loss": -1.155358910560608,
+      "mean_reward": 3.5
+    },
+    {
+      "step": 65,
+      "loss": -0.8387902975082397,
+      "mean_reward": 4.157792091369629
+    },
+    {
+      "step": 66,
+      "loss": 1.4733036756515503,
+      "mean_reward": 3.8125
+    },
+    {
+      "step": 67,
+      "loss": -16.366968154907227,
+      "mean_reward": 3.0
+    },
+    {
+      "step": 68,
+      "loss": -3.1346218585968018,
+      "mean_reward": 3.2856640815734863
+    },
+    {
+      "step": 69,
+      "loss": -2.080575466156006,
+      "mean_reward": 2.045185089111328
+    },
+    {
+      "step": 70,
+      "loss": 2.41329288482666,
+      "mean_reward": 4.083333492279053
+    },
+    {
+      "step": 71,
+      "loss": -0.7303788661956787,
+      "mean_reward": 3.75
+    },
+    {
+      "step": 72,
+      "loss": -0.0,
+      "mean_reward": 4.5
+    },
+    {
+      "step": 73,
+      "loss": -7.943332672119141,
+      "mean_reward": 3.75
+    },
+    {
+      "step": 74,
+      "loss": 0.25081396102905273,
+      "mean_reward": 5.94444465637207
+    },
+    {
+      "step": 75,
+      "loss": -1.0580360889434814,
+      "mean_reward": 5.75
+    },
+    {
+      "step": 76,
+      "loss": 5.895859718322754,
+      "mean_reward": 3.2250001430511475
+    },
+    {
+      "step": 77,
+      "loss": -1.0139503479003906,
+      "mean_reward": 5.75
+    },
+    {
+      "step": 78,
+      "loss": -1.7023394107818604,
+      "mean_reward": 4.0
+    },
+    {
+      "step": 79,
+      "loss": 1.0543173551559448,
+      "mean_reward": 4.611111164093018
+    },
+    {
+      "step": 80,
+      "loss": -18.971580505371094,
+      "mean_reward": 2.3333334922790527
+    },
+    {
+      "step": 81,
+      "loss": -5.702151775360107,
+      "mean_reward": 2.75
+    },
+    {
+      "step": 82,
+      "loss": -0.2098209261894226,
+      "mean_reward": 4.25
+    },
+    {
+      "step": 83,
+      "loss": -7.250083923339844,
+      "mean_reward": 6.041666507720947
+    },
+    {
+      "step": 84,
+      "loss": 3.515712261199951,
+      "mean_reward": 2.7582340240478516
+    },
+    {
+      "step": 85,
+      "loss": 17.832260131835938,
+      "mean_reward": 4.10678768157959
+    },
+    {
+      "step": 86,
+      "loss": -9.932039260864258,
+      "mean_reward": 2.75
+    },
+    {
+      "step": 87,
+      "loss": -1.8566513061523438,
+      "mean_reward": 3.9547619819641113
+    },
+    {
+      "step": 88,
+      "loss": -0.2583284378051758,
+      "mean_reward": 3.8326022624969482
+    },
+    {
+      "step": 89,
+      "loss": -2.016559600830078,
+      "mean_reward": 2.892857074737549
+    },
+    {
+      "step": 90,
+      "loss": -0.0,
+      "mean_reward": 3.5
+    },
+    {
+      "step": 91,
+      "loss": -0.0,
+      "mean_reward": 4.5
+    },
+    {
+      "step": 92,
+      "loss": -7.438061714172363,
+      "mean_reward": 4.300000190734863
+    },
+    {
+      "step": 93,
+      "loss": -0.0,
+      "mean_reward": 6.5
+    },
+    {
+      "step": 94,
+      "loss": -0.5814043879508972,
+      "mean_reward": 4.504040241241455
+    },
+    {
+      "step": 95,
+      "loss": 1.4101130962371826,
+      "mean_reward": 3.8690476417541504
+    },
+    {
+      "step": 96,
+      "loss": -5.991986274719238,
+      "mean_reward": 5.5
+    },
+    {
+      "step": 97,
+      "loss": -0.0,
+      "mean_reward": 4.5
+    },
+    {
+      "step": 98,
+      "loss": -0.0,
+      "mean_reward": 3.5
+    },
+    {
+      "step": 99,
+      "loss": -0.1972467005252838,
+      "mean_reward": 5.449999809265137
+    },
+    {
+      "step": 100,
+      "loss": -0.0,
+      "mean_reward": 6.5
+    }
+  ]
+}
